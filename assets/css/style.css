@@ -1,0 +1,105 @@
+/* /assets/css/style.css */
+:root {
+    --bg-body: #f0f2f5;
+    --card-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    --libre: #28a745;
+    --ocupada: #dc3545;
+    --cerrando: #ffc107;
+    --dark-accent: #1a1c23;
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+/* --- MAPA DE SALÓN ---[cite: 23] */
+.mesa-card {
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    text-decoration: none !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.mesa-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.mesa-card h2 { font-size: 2.2rem; margin: 0; }
+.mesa-card small { font-size: 0.85rem; opacity: 0.9; }
+
+/* Estados de Mesa con gradientes[cite: 23] */
+.libre { 
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%); 
+    color: white; 
+}
+.ocupada { 
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%); 
+    color: white; 
+}
+.cerrando { 
+    background: linear-gradient(135deg, #f1c40f 0%, #f39c12 100%); 
+    color: #212529; 
+}
+
+/* --- COMANDA TÁCTIL ---[cite: 14] */
+.producto-btn {
+    min-height: 100px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 2px solid #dee2e6;
+    background: white;
+    transition: all 0.2s;
+}
+
+.producto-btn:active {
+    transform: scale(0.95);
+    background-color: #f8f9fa;
+}
+
+.producto-btn span {
+    display: block;
+    color: #444;
+}
+
+.producto-btn small {
+    color: var(--libre);
+    font-size: 0.9rem;
+}
+
+/* --- MONITOR DE COCINA ---[cite: 13] */
+.card-pedido {
+    border: none;
+    border-top: 6px solid var(--cerrando);
+    border-radius: 12px;
+}
+
+.pedido-tiempo {
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+/* --- TICKETS E IMPRESIÓN ---[cite: 19] */
+@media print {
+    .no-print { display: none !important; }
+    body { background: white; }
+    .container { width: 100% !important; max-width: 100% !important; }
+}
+
+/* --- UTILIDADES --- */
+.shadow-custom { box-shadow: var(--card-shadow); }
+.rounded-xl { border-radius: 15px; }

@@ -1,0 +1,5 @@
+Colocar aquí los archivos del certificado digital de ARCA:
+- certificado.crt
+- privada.key
+
+Esta carpeta queda bloqueada por .htaccess. No subirla públicamente ni compartir la clave privada.
